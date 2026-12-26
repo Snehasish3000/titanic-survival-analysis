@@ -1,0 +1,9 @@
+Feature,Test,Sample_Size,Statistic,DOF,P_Value,P_Value_Formatted,Significant_at_0_05,Interpretation
+TitleGroup,Chi-Square,891,288.12,4,3.957861347159744e-61,3.958e-61,Yes,Strongest categorical association with survival
+Sex,Chi-Square,891,260.72,1,1.1973570627755645e-58,1.197e-58,Yes,Large survival gap between female (74.20%) and male (18.89%) passengers
+Pclass,Chi-Square,891,102.89,2,4.549251711298793e-23,4.549e-23,Yes,Higher ticket class strongly associated with higher survival
+HasCabin,Chi-Square,891,87.94,1,6.7419704360811776e-21,6.742e-21,Yes,Recorded cabin indicator strongly associated with survival
+IsAlone,Chi-Square,891,36.0,1,1.9726543846517113e-09,1.973e-09,Yes,Passengers traveling with family survived at higher rates than solo travelers
+Embarked,Chi-Square,889,26.49,2,1.769922284120912e-06,1.770e-06,Yes,Port differences statistically significant; confounded by Pclass mix
+Fare,Mann-Whitney U,891,129951.5,-,4.553477179250237e-22,4.553e-22,Yes,Survivors paid significantly higher fares (median 26.00 vs 10.50)
+Age,Mann-Whitney U,714,57682.0,-,0.16049252477737763,0.1605,No,Not significant overall; effect concentrated in children (0-12) and seniors (61-80)

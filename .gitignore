@@ -1,0 +1,29 @@
+# Python bytecode and caches
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+
+# Virtual environments
+.venv/
+venv/
+env/
+ENV/
+
+# Jupyter checkpoints
+.ipynb_checkpoints/
+
+# Editor and OS files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Keep generated analysis outputs and final PDF report tracked for GitHub viewing
+!outputs/
+!outputs/*.csv
+!outputs/charts/
+!outputs/charts/*.png
+!report/
+!report/*.pdf
